@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: notification-service
+  cloud:
+    config:
+      uri: http://localhost:8888
+      fail-fast: true
+
+crm:
+  kafka:
+    topics:
+      lead-created: lead-created
+      customer-created: customer-created
+      opportunity-created: opportunity-created

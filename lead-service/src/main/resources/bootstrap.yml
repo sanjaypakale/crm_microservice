@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: lead-service
+  cloud:
+    config:
+      uri: http://localhost:8888
+      fail-fast: true
+    openfeign:
+      circuitbreaker:
+        enabled: true
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      customerService:
+        base-config: default
+  retry:
+    instances:
+      customerService:
+        base-config: default

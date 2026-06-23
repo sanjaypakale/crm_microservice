@@ -1,0 +1,22 @@
+server:
+  port: 8084
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5435/notification_db
+    username: crm
+    password: crm123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+crm:
+  kafka:
+    topics:
+      lead-created: lead-created
+      customer-created: customer-created
+      opportunity-created: opportunity-created

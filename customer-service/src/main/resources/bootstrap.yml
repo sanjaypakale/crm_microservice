@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: customer-service
+  cloud:
+    config:
+      uri: http://localhost:8888
+      fail-fast: true
+
+crm:
+  kafka:
+    topics:
+      customer-created: customer-created
